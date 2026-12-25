@@ -36,6 +36,12 @@
       "best_for": "Privacy policy + cookie consent on your firm's website",
       "summary": "Attorney-vetted privacy policy / ToS / cookie-consent generator that auto-updates as state privacy laws change (CCPA, CPRA, VCDPA, etc.). Free tier covers basics; $10-19/mo unlocks cookie consent + DSAR.",
       "access_type": "affiliate"
+    },
+    {
+      "name": "Signeasy",
+      "best_for": "Fast e-signature + contract management",
+      "summary": "Electronic signature and contract management platform for sending, signing, and managing engagement letters and client contracts.",
+      "access_type": "affiliate"
     }
   ],
   "comparisons": [

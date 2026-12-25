@@ -9,7 +9,7 @@ Structured vendor comparison dataset for **Enterprise WordPress Hosting**, publi
 - **Local JSON File:** [./comparison-summary.json](./comparison-summary.json)
 - **Last Updated:** 2026-12-25
 
-## Vendor Comparison Table (7 Vendors)
+## Vendor Comparison Table (8 Vendors)
 
 | Vendor | Best For | Summary | Access Type |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Structured vendor comparison dataset for **Enterprise WordPress Hosting**, publi
 | Kinsta | 50-250k visits, agency or SaaS | Best mix of speed, support, multisite mgmt; GCP infra | affiliate |
 | WP Engine | 250k+ WooCommerce / enterprise | Strong WooCommerce tooling; enterprise support SLAs | direct |
 | Pressable | Automattic ecosystem / Jetpack-heavy | Native Automattic stack, Jetpack bundled | affiliate |
+| UptimeRobot | 24/7 uptime, SSL, and keyword monitoring | Website, SSL, keyword, and cron monitoring with email, SMS, and Slack alerts to catch WordPress outages early. | affiliate |
 | Liquid Web | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Liquid Web's site. | direct |
 | Bluehost | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Bluehost's site. | direct |
 | Elementor | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Elementor's site. | direct |

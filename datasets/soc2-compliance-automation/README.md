@@ -9,7 +9,7 @@ Structured vendor comparison dataset for **B2B SaaS Security & Compliance**, pub
 - **Local JSON File:** [./comparison-summary.json](./comparison-summary.json)
 - **Last Updated:** 2026-12-25
 
-## Vendor Comparison Table (6 Vendors)
+## Vendor Comparison Table (7 Vendors)
 
 | Vendor | Best For | Summary | Access Type |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Structured vendor comparison dataset for **B2B SaaS Security & Compliance**, pub
 | NordLayer | Network security | Cloud VPN with zero-trust controls. Closes the network-access section of vendor questionnaires in a week. | direct |
 | NordPass | Password + credential control (SOC 2 CC6.1) | Encrypted business password vault with SSO, MFA enforcement, and activity logs. Closes credential-sharing audit findings in a day. | affiliate |
 | NordVPN | Small-team remote VPN (1-15 people) | Fast encrypted remote access for early-stage distributed founders and engineers before upgrading to full zero-trust. | affiliate |
+| Bavnscan | Vulnerability scanning (SOC 2 CC7.1) | Self-serve early-warning vulnerability scanner covering websites, code, containers, cloud, networks, and Linux machines. | affiliate |
 | Vanta | SOC 2 audit | Industry-standard SOC 2 platform. We route your info to a Vanta partner manager - they'll set up your demo and your audit timeline. | direct |
 
 ## Head-to-Head Comparisons (6 Pages)

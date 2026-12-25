@@ -32,6 +32,12 @@
       "access_type": "affiliate"
     },
     {
+      "name": "UptimeRobot",
+      "best_for": "24/7 uptime, SSL, and keyword monitoring",
+      "summary": "Website, SSL, keyword, and cron monitoring with email, SMS, and Slack alerts to catch WordPress outages early.",
+      "access_type": "affiliate"
+    },
+    {
       "name": "Liquid Web",
       "best_for": "Alternative option (secondary)",
       "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Liquid Web's site.",

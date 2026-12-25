@@ -9,7 +9,7 @@ Structured vendor comparison dataset for **Legal Practice Management**, publishe
 - **Local JSON File:** [./comparison-summary.json](./comparison-summary.json)
 - **Last Updated:** 2026-12-25
 
-## Vendor Comparison Table (5 Vendors)
+## Vendor Comparison Table (6 Vendors)
 
 | Vendor | Best For | Summary | Access Type |
 | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ Structured vendor comparison dataset for **Legal Practice Management**, publishe
 | Smokeball | Document automation (estate / family / RE) | HotDocs-powered template engine. Right product when document automation IS the practice. | direct |
 | MyCase | Personal injury / contingency / insurance | Contingency tracking + insurance demand letters + medical record handling. | direct |
 | Termly | Privacy policy + cookie consent on your firm's website | Attorney-vetted privacy policy / ToS / cookie-consent generator that auto-updates as state privacy laws change (CCPA, CPRA, VCDPA, etc.). Free tier covers basics; $10-19/mo unlocks cookie consent + DSAR. | affiliate |
+| Signeasy | Fast e-signature + contract management | Electronic signature and contract management platform for sending, signing, and managing engagement letters and client contracts. | affiliate |
 
 ## Head-to-Head Comparisons (6 Pages)
 

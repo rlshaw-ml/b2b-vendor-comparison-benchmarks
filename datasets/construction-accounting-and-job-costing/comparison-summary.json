@@ -26,6 +26,12 @@
       "access_type": "direct"
     },
     {
+      "name": "Joiin",
+      "best_for": "Multi-entity financial consolidation (QuickBooks / Xero)",
+      "summary": "Financial and operational reporting and multi-entity consolidation app that connects directly with QuickBooks and Xero.",
+      "access_type": "affiliate"
+    },
+    {
       "name": "Procore",
       "best_for": "Commercial GC $25M+",
       "summary": "Industry standard for commercial GCs. Sales-led process; we route you to a Procore partner manager.",
@@ -68,9 +74,9 @@
       "description": "Compare QuickBooks Online vs JobTread in 2026: choose QuickBooks Online for books are a mess, or JobTread for full project mgmt + estimating."
     },
     {
-      "title": "QuickBooks Online vs Procore",
-      "url": "https://contractoraccountingfit.com/compare/quickbooks-online-vs-procore/",
-      "description": "Compare QuickBooks Online vs Procore in 2026: choose QuickBooks Online for books are a mess, or Procore for commercial gc $25m+."
+      "title": "QuickBooks Online vs Joiin",
+      "url": "https://contractoraccountingfit.com/compare/quickbooks-online-vs-joiin/",
+      "description": "Compare QuickBooks Online vs Joiin in 2026: choose QuickBooks Online for books are a mess, or Joiin for multi-entity financial consolidation (quickbooks"
     },
     {
       "title": "Contractor Foreman vs JobTread",
@@ -78,14 +84,14 @@
       "description": "Compare Contractor Foreman vs JobTread in 2026: choose Contractor Foreman for job costing on qb is broken, or JobTread for full project mgmt + estimating."
     },
     {
-      "title": "Contractor Foreman vs Procore",
-      "url": "https://contractoraccountingfit.com/compare/contractor-foreman-vs-procore/",
-      "description": "Compare Contractor Foreman vs Procore in 2026: choose Contractor Foreman for job costing on qb is broken, or Procore for commercial gc $25m+."
+      "title": "Contractor Foreman vs Joiin",
+      "url": "https://contractoraccountingfit.com/compare/contractor-foreman-vs-joiin/",
+      "description": "Compare Contractor Foreman vs Joiin in 2026: choose Contractor Foreman for job costing on qb is broken, or Joiin for multi-entity financial consolidation"
     },
     {
-      "title": "JobTread vs Procore",
-      "url": "https://contractoraccountingfit.com/compare/jobtread-vs-procore/",
-      "description": "Compare JobTread vs Procore in 2026: choose JobTread for full project mgmt + estimating, or Procore for commercial gc $25m+."
+      "title": "JobTread vs Joiin",
+      "url": "https://contractoraccountingfit.com/compare/jobtread-vs-joiin/",
+      "description": "Compare JobTread vs Joiin in 2026: choose JobTread for full project mgmt + estimating, or Joiin for multi-entity financial consolidation (quickbooks /"
     }
   ],
   "scenarios": [
@@ -105,9 +111,9 @@
       "description": "Top 2026 pick for Full project mgmt + estimating: JobTread, with QuickBooks Online as runner-up. Compare verified buyer fit."
     },
     {
-      "title": "Best for Commercial GC $25M+",
-      "url": "https://contractoraccountingfit.com/best-for/commercial-gc-25m-plus/",
-      "description": "Top 2026 pick for Commercial GC $25M+: Procore, with QuickBooks Online as runner-up. Compare verified buyer fit."
+      "title": "Best for Multi-entity financial consolidation",
+      "url": "https://contractoraccountingfit.com/best-for/multi-entity-financial-consolidation/",
+      "description": "Top 2026 pick for Multi-entity financial consolidation (QuickBooks / Xero): Joiin, with QuickBooks Online as runner-up. Compare verified buyer fit."
     }
   ]
 }

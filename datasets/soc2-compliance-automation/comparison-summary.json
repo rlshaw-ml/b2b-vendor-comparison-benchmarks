@@ -38,6 +38,12 @@
       "access_type": "affiliate"
     },
     {
+      "name": "Bavnscan",
+      "best_for": "Vulnerability scanning (SOC 2 CC7.1)",
+      "summary": "Self-serve early-warning vulnerability scanner covering websites, code, containers, cloud, networks, and Linux machines.",
+      "access_type": "affiliate"
+    },
+    {
       "name": "Vanta",
       "best_for": "SOC 2 audit",
       "summary": "Industry-standard SOC 2 platform. We route your info to a Vanta partner manager - they'll set up your demo and your audit timeline.",
