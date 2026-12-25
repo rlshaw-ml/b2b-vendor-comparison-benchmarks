@@ -9,7 +9,7 @@ Structured vendor comparison dataset for **Legal Practice Management**, publishe
 - **Local JSON File:** [./comparison-summary.json](./comparison-summary.json)
 - **Last Updated:** 2026-12-25
 
-## Vendor Comparison Table (6 Vendors)
+## Vendor Comparison Table (7 Vendors)
 
 | Vendor | Best For | Summary | Access Type |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Structured vendor comparison dataset for **Legal Practice Management**, publishe
 | MyCase | Personal injury / contingency / insurance | Contingency tracking + insurance demand letters + medical record handling. | direct |
 | Termly | Privacy policy + cookie consent on your firm's website | Attorney-vetted privacy policy / ToS / cookie-consent generator that auto-updates as state privacy laws change (CCPA, CPRA, VCDPA, etc.). Free tier covers basics; $10-19/mo unlocks cookie consent + DSAR. | affiliate |
 | Signeasy | Fast e-signature + contract management | Electronic signature and contract management platform for sending, signing, and managing engagement letters and client contracts. | affiliate |
+| BoldSign | Cost-effective e-signature + reusable templates | Electronic signature platform with audit trails, reusable templates, bulk send, and HIPAA/SOC 2 Type 2 compliance for solo attorneys sending engagement letters and client agreements. | affiliate |
 
 ## Head-to-Head Comparisons (6 Pages)
 

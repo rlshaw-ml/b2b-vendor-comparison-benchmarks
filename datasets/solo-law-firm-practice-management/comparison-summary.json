@@ -42,6 +42,12 @@
       "best_for": "Fast e-signature + contract management",
       "summary": "Electronic signature and contract management platform for sending, signing, and managing engagement letters and client contracts.",
       "access_type": "affiliate"
+    },
+    {
+      "name": "BoldSign",
+      "best_for": "Cost-effective e-signature + reusable templates",
+      "summary": "Electronic signature platform with audit trails, reusable templates, bulk send, and HIPAA/SOC 2 Type 2 compliance for solo attorneys sending engagement letters and client agreements.",
+      "access_type": "affiliate"
     }
   ],
   "comparisons": [

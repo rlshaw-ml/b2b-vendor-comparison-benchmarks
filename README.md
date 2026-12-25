@@ -3,7 +3,7 @@
 Open, structured vendor comparison datasets and evaluation methodology links across **8 B2B software and service verticals**, maintained by Shaw Consulting Services LLC.
 
 - **Verticals:** 8
-- **Vendors Tracked:** 51
+- **Vendors Tracked:** 52
 - **Head-to-Head Comparison Pages:** 48
 - **Scenario Guides:** 32
 - **Last Updated:** 2026-12-25
@@ -14,7 +14,7 @@ Open, structured vendor comparison datasets and evaluation methodology links acr
 | Vertical | Live Site | Vendors | Updated | Methodology | Live JSON | Local Dataset |
 | --- | --- | ---: | --- | --- | --- | --- |
 | B2B SaaS Security & Compliance | [SOC 2 Pickr](https://soc2pickr.com/) | 7 | 2026-12-25 | [Methodology](https://soc2pickr.com/methodology/) | [Live JSON](https://soc2pickr.com/data/comparison-summary.json) | [Dataset](./datasets/soc2-compliance-automation/README.md) |
-| Legal Practice Management | [Solo Firm Stack](https://solofirmstack.com/) | 6 | 2026-12-25 | [Methodology](https://solofirmstack.com/methodology/) | [Live JSON](https://solofirmstack.com/data/comparison-summary.json) | [Dataset](./datasets/solo-law-firm-practice-management/README.md) |
+| Legal Practice Management | [Solo Firm Stack](https://solofirmstack.com/) | 7 | 2026-12-25 | [Methodology](https://solofirmstack.com/methodology/) | [Live JSON](https://solofirmstack.com/data/comparison-summary.json) | [Dataset](./datasets/solo-law-firm-practice-management/README.md) |
 | Private Aviation Charter | [Jet Pickr](https://jetpickr.com/) | 4 | 2026-12-25 | [Methodology](https://jetpickr.com/methodology/) | [Live JSON](https://jetpickr.com/data/comparison-summary.json) | [Dataset](./datasets/private-aviation-charter/README.md) |
 | International Founder US Setup & Immigration | [Startup Visa Path](https://startupvisapath.com/) | 4 | 2026-12-25 | [Methodology](https://startupvisapath.com/methodology/) | [Live JSON](https://startupvisapath.com/data/comparison-summary.json) | [Dataset](./datasets/startup-us-setup-and-immigration/README.md) |
 | Enterprise WordPress Hosting | [WP Host by Scale](https://wphostbyscale.com/) | 8 | 2026-12-25 | [Methodology](https://wphostbyscale.com/methodology/) | [Live JSON](https://wphostbyscale.com/data/comparison-summary.json) | [Dataset](./datasets/enterprise-wordpress-hosting/README.md) |
