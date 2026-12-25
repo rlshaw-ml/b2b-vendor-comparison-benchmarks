@@ -1,0 +1,95 @@
+{
+  "site": "Solo Firm Stack",
+  "domain": "solofirmstack.com",
+  "url": "https://solofirmstack.com/",
+  "publisher": "Shaw Consulting Services LLC",
+  "updated_at": "2026-12-25",
+  "methodology_url": "https://solofirmstack.com/methodology/",
+  "llms_txt_url": "https://solofirmstack.com/llms.txt",
+  "providers": [
+    {
+      "name": "Clio Manage",
+      "best_for": "Case management + billing + trust accounting",
+      "summary": "Industry default. Strongest case management, mature trust accounting, best long-term ROI for general civil.",
+      "access_type": "direct"
+    },
+    {
+      "name": "DocuSign",
+      "best_for": "E-signature on engagement letters and contracts",
+      "summary": "Industry standard. Every law firm uses it. works alongside any PM software.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Smokeball",
+      "best_for": "Document automation (estate / family / RE)",
+      "summary": "HotDocs-powered template engine. Right product when document automation IS the practice.",
+      "access_type": "direct"
+    },
+    {
+      "name": "MyCase",
+      "best_for": "Personal injury / contingency / insurance",
+      "summary": "Contingency tracking + insurance demand letters + medical record handling.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Termly",
+      "best_for": "Privacy policy + cookie consent on your firm's website",
+      "summary": "Attorney-vetted privacy policy / ToS / cookie-consent generator that auto-updates as state privacy laws change (CCPA, CPRA, VCDPA, etc.). Free tier covers basics; $10-19/mo unlocks cookie consent + DSAR.",
+      "access_type": "affiliate"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Clio Manage vs DocuSign",
+      "url": "https://solofirmstack.com/compare/clio-manage-vs-docusign/",
+      "description": "Compare Clio Manage vs DocuSign in 2026: choose Clio Manage for case management + billing + trust accounting, or DocuSign for e-signature on engagement"
+    },
+    {
+      "title": "Clio Manage vs Smokeball",
+      "url": "https://solofirmstack.com/compare/clio-manage-vs-smokeball/",
+      "description": "Compare Clio Manage vs Smokeball in 2026: choose Clio Manage for case management + billing + trust accounting, or Smokeball for document automation"
+    },
+    {
+      "title": "Clio Manage vs MyCase",
+      "url": "https://solofirmstack.com/compare/clio-manage-vs-mycase/",
+      "description": "Compare Clio Manage vs MyCase in 2026: choose Clio Manage for case management + billing + trust accounting, or MyCase for personal injury / contingency /"
+    },
+    {
+      "title": "DocuSign vs Smokeball",
+      "url": "https://solofirmstack.com/compare/docusign-vs-smokeball/",
+      "description": "Compare DocuSign vs Smokeball in 2026: choose DocuSign for e-signature on engagement letters and contracts, or Smokeball for document automation (estate"
+    },
+    {
+      "title": "DocuSign vs MyCase",
+      "url": "https://solofirmstack.com/compare/docusign-vs-mycase/",
+      "description": "Compare DocuSign vs MyCase in 2026: choose DocuSign for e-signature on engagement letters and contracts, or MyCase for personal injury / contingency /"
+    },
+    {
+      "title": "Smokeball vs MyCase",
+      "url": "https://solofirmstack.com/compare/smokeball-vs-mycase/",
+      "description": "Compare Smokeball vs MyCase in 2026: choose Smokeball for document automation (estate / family / re), or MyCase for personal injury / contingency /"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Best for Case management + billing + trust accounting",
+      "url": "https://solofirmstack.com/best-for/case-management-plus-billing-plus-trust/",
+      "description": "Top 2026 pick for Case management + billing + trust accounting: Clio Manage, with DocuSign as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for E-signature on engagement letters and contracts",
+      "url": "https://solofirmstack.com/best-for/e-signature-on-engagement-letters-and-contracts/",
+      "description": "Top 2026 pick for E-signature on engagement letters and contracts: DocuSign, with Clio Manage as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Document automation",
+      "url": "https://solofirmstack.com/best-for/document-automation/",
+      "description": "Top 2026 pick for Document automation (estate / family / RE): Smokeball, with Clio Manage as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Personal injury / contingency / insurance",
+      "url": "https://solofirmstack.com/best-for/personal-injury-contingency-insurance/",
+      "description": "Top 2026 pick for Personal injury / contingency / insurance: MyCase, with Clio Manage as runner-up. Compare verified buyer fit."
+    }
+  ]
+}

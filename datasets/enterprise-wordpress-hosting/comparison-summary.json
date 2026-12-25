@@ -1,0 +1,107 @@
+{
+  "site": "WP Host by Scale",
+  "domain": "wphostbyscale.com",
+  "url": "https://wphostbyscale.com/",
+  "publisher": "Shaw Consulting Services LLC",
+  "updated_at": "2026-12-25",
+  "methodology_url": "https://wphostbyscale.com/methodology/",
+  "llms_txt_url": "https://wphostbyscale.com/llms.txt",
+  "providers": [
+    {
+      "name": "Cloudways",
+      "best_for": "Under 50k visits, price-sensitive",
+      "summary": "VPS-backed managed WordPress, pay for what you use",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "Kinsta",
+      "best_for": "50-250k visits, agency or SaaS",
+      "summary": "Best mix of speed, support, multisite mgmt; GCP infra",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "WP Engine",
+      "best_for": "250k+ WooCommerce / enterprise",
+      "summary": "Strong WooCommerce tooling; enterprise support SLAs",
+      "access_type": "direct"
+    },
+    {
+      "name": "Pressable",
+      "best_for": "Automattic ecosystem / Jetpack-heavy",
+      "summary": "Native Automattic stack, Jetpack bundled",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "Liquid Web",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Liquid Web's site.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Bluehost",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Bluehost's site.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Elementor",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Elementor's site.",
+      "access_type": "direct"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Cloudways vs Kinsta",
+      "url": "https://wphostbyscale.com/compare/cloudways-vs-kinsta/",
+      "description": "Compare Cloudways vs Kinsta in 2026: choose Cloudways for under 50k visits, price-sensitive, or Kinsta for 50-250k visits, agency or saas."
+    },
+    {
+      "title": "Cloudways vs WP Engine",
+      "url": "https://wphostbyscale.com/compare/cloudways-vs-wp-engine/",
+      "description": "Compare Cloudways vs WP Engine in 2026: choose Cloudways for under 50k visits, price-sensitive, or WP Engine for 250k+ woocommerce / enterprise."
+    },
+    {
+      "title": "Cloudways vs Pressable",
+      "url": "https://wphostbyscale.com/compare/cloudways-vs-pressable/",
+      "description": "Compare Cloudways vs Pressable in 2026: choose Cloudways for under 50k visits, price-sensitive, or Pressable for automattic ecosystem / jetpack-heavy."
+    },
+    {
+      "title": "Kinsta vs WP Engine",
+      "url": "https://wphostbyscale.com/compare/kinsta-vs-wp-engine/",
+      "description": "Compare Kinsta vs WP Engine in 2026: choose Kinsta for 50-250k visits, agency or saas, or WP Engine for 250k+ woocommerce / enterprise."
+    },
+    {
+      "title": "Kinsta vs Pressable",
+      "url": "https://wphostbyscale.com/compare/kinsta-vs-pressable/",
+      "description": "Compare Kinsta vs Pressable in 2026: choose Kinsta for 50-250k visits, agency or saas, or Pressable for automattic ecosystem / jetpack-heavy."
+    },
+    {
+      "title": "WP Engine vs Pressable",
+      "url": "https://wphostbyscale.com/compare/wp-engine-vs-pressable/",
+      "description": "Compare WP Engine vs Pressable in 2026: choose WP Engine for 250k+ woocommerce / enterprise, or Pressable for automattic ecosystem / jetpack-heavy."
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Best for Under 50k visits, price-sensitive",
+      "url": "https://wphostbyscale.com/best-for/under-50k-visits-price-sensitive/",
+      "description": "Top 2026 pick for Under 50k visits, price-sensitive: Cloudways, with Kinsta as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for 50-250k visits, agency or SaaS",
+      "url": "https://wphostbyscale.com/best-for/50-250k-visits-agency-or-saas/",
+      "description": "Top 2026 pick for 50-250k visits, agency or SaaS: Kinsta, with Cloudways as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for 250k+ WooCommerce / enterprise",
+      "url": "https://wphostbyscale.com/best-for/250k-plus-woocommerce-enterprise/",
+      "description": "Top 2026 pick for 250k+ WooCommerce / enterprise: WP Engine, with Cloudways as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Automattic ecosystem / Jetpack-heavy",
+      "url": "https://wphostbyscale.com/best-for/automattic-ecosystem-jetpack-heavy/",
+      "description": "Top 2026 pick for Automattic ecosystem / Jetpack-heavy: Pressable, with Cloudways as runner-up. Compare verified buyer fit."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "site": "POS Pickr",
+  "domain": "pospickr.com",
+  "url": "https://pospickr.com/",
+  "publisher": "Shaw Consulting Services LLC",
+  "updated_at": "2026-12-25",
+  "methodology_url": "https://pospickr.com/methodology/",
+  "llms_txt_url": "https://pospickr.com/llms.txt",
+  "providers": [
+    {
+      "name": "TouchBistro",
+      "best_for": "iPad-based mid-size FSR",
+      "summary": "iPad-first table-side ordering.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Toast Advocates",
+      "best_for": "Full-service restaurant $30k+/mo",
+      "summary": "Deepest FSR workflow + integrated payroll.",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "Lightspeed Restaurant",
+      "best_for": "QSR / cafe / flexible hospitality",
+      "summary": "Fast counter and table workflow, menu management, and multi-channel reporting.",
+      "access_type": "direct"
+    },
+    {
+      "name": "7shifts",
+      "best_for": "Already have POS, need staff scheduling",
+      "summary": "Industry-standard scheduling for 10,000+ restaurants.",
+      "access_type": "direct"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "TouchBistro vs Toast Advocates",
+      "url": "https://pospickr.com/compare/touchbistro-vs-toast-advocates/",
+      "description": "Compare TouchBistro vs Toast Advocates in 2026: choose TouchBistro for ipad-based mid-size fsr, or Toast Advocates for full-service restaurant $30k+/mo."
+    },
+    {
+      "title": "TouchBistro vs Lightspeed Restaurant",
+      "url": "https://pospickr.com/compare/touchbistro-vs-lightspeed-restaurant/",
+      "description": "Compare TouchBistro vs Lightspeed Restaurant in 2026: choose TouchBistro for ipad-based mid-size fsr, or Lightspeed Restaurant for qsr / cafe / flexible"
+    },
+    {
+      "title": "TouchBistro vs 7shifts",
+      "url": "https://pospickr.com/compare/touchbistro-vs-7shifts/",
+      "description": "Compare TouchBistro vs 7shifts in 2026: choose TouchBistro for ipad-based mid-size fsr, or 7shifts for already have pos, need staff scheduling."
+    },
+    {
+      "title": "Toast Advocates vs Lightspeed Restaurant",
+      "url": "https://pospickr.com/compare/toast-advocates-vs-lightspeed-restaurant/",
+      "description": "Compare Toast Advocates vs Lightspeed Restaurant in 2026: choose Toast Advocates for full-service restaurant $30k+/mo, or Lightspeed Restaurant for qsr /"
+    },
+    {
+      "title": "Toast Advocates vs 7shifts",
+      "url": "https://pospickr.com/compare/toast-advocates-vs-7shifts/",
+      "description": "Compare Toast Advocates vs 7shifts in 2026: choose Toast Advocates for full-service restaurant $30k+/mo, or 7shifts for already have pos, need staff"
+    },
+    {
+      "title": "Lightspeed Restaurant vs 7shifts",
+      "url": "https://pospickr.com/compare/lightspeed-restaurant-vs-7shifts/",
+      "description": "Compare Lightspeed Restaurant vs 7shifts in 2026: choose Lightspeed Restaurant for qsr / cafe / flexible hospitality, or 7shifts for already have pos"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Best for iPad-based mid-size FSR",
+      "url": "https://pospickr.com/best-for/ipad-based-mid-size-fsr/",
+      "description": "Top 2026 pick for iPad-based mid-size FSR: TouchBistro, with Toast Advocates as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Full-service restaurant $30k+/mo",
+      "url": "https://pospickr.com/best-for/full-service-restaurant-30k-plus-mo/",
+      "description": "Top 2026 pick for Full-service restaurant $30k+/mo: Toast Advocates, with TouchBistro as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for QSR / cafe / flexible hospitality",
+      "url": "https://pospickr.com/best-for/qsr-cafe-flexible-hospitality/",
+      "description": "Top 2026 pick for QSR / cafe / flexible hospitality: Lightspeed Restaurant, with TouchBistro as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Already have POS, need staff scheduling",
+      "url": "https://pospickr.com/best-for/already-have-pos-need-staff-scheduling/",
+      "description": "Top 2026 pick for Already have POS, need staff scheduling: 7shifts, with TouchBistro as runner-up. Compare verified buyer fit."
+    }
+  ]
+}

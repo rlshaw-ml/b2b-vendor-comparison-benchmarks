@@ -1,0 +1,89 @@
+{
+  "site": "Jet Pickr",
+  "domain": "jetpickr.com",
+  "url": "https://jetpickr.com/",
+  "publisher": "Shaw Consulting Services LLC",
+  "updated_at": "2026-12-25",
+  "methodology_url": "https://jetpickr.com/methodology/",
+  "llms_txt_url": "https://jetpickr.com/llms.txt",
+  "providers": [
+    {
+      "name": "Jettly",
+      "best_for": "First-time / occasional flyer, fast quote",
+      "summary": "23,000+ aircraft network, fast quote. Best entry point.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Villiers Jets",
+      "best_for": "Repeat flyer (4+ trips/year)",
+      "summary": "Best for repeat flyers. Consistent service and pricing across recurring bookings.",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "PrivateJetFinder",
+      "best_for": "International / European trip + flat-fee transparency",
+      "summary": "~1,000 flight operators, EU-strong, simple flat fees by jet size.",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "Jets & Partners",
+      "best_for": "Empty legs / corporate / aircraft purchase",
+      "summary": "50/50 revenue split + aircraft transaction expertise (used jet sales). Best for serious operators.",
+      "access_type": "direct"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Jettly vs Villiers Jets",
+      "url": "https://jetpickr.com/compare/jettly-vs-villiers-jets/",
+      "description": "Compare Jettly vs Villiers Jets in 2026: choose Jettly for first-time / occasional flyer, fast quote, or Villiers Jets for repeat flyer (4+ trips/year)."
+    },
+    {
+      "title": "Jettly vs PrivateJetFinder",
+      "url": "https://jetpickr.com/compare/jettly-vs-privatejetfinder/",
+      "description": "Compare Jettly vs PrivateJetFinder in 2026: choose Jettly for first-time / occasional flyer, fast quote, or PrivateJetFinder for international / european"
+    },
+    {
+      "title": "Jettly vs Jets & Partners",
+      "url": "https://jetpickr.com/compare/jettly-vs-jets-and-partners/",
+      "description": "Compare Jettly vs Jets & Partners in 2026: choose Jettly for first-time / occasional flyer, fast quote, or Jets & Partners for empty legs / corporate /"
+    },
+    {
+      "title": "Villiers Jets vs PrivateJetFinder",
+      "url": "https://jetpickr.com/compare/villiers-jets-vs-privatejetfinder/",
+      "description": "Compare Villiers Jets vs PrivateJetFinder in 2026: choose Villiers Jets for repeat flyer (4+ trips/year), or PrivateJetFinder for international /"
+    },
+    {
+      "title": "Villiers Jets vs Jets & Partners",
+      "url": "https://jetpickr.com/compare/villiers-jets-vs-jets-and-partners/",
+      "description": "Compare Villiers Jets vs Jets & Partners in 2026: choose Villiers Jets for repeat flyer (4+ trips/year), or Jets & Partners for empty legs / corporate /"
+    },
+    {
+      "title": "PrivateJetFinder vs Jets & Partners",
+      "url": "https://jetpickr.com/compare/privatejetfinder-vs-jets-and-partners/",
+      "description": "Compare PrivateJetFinder vs Jets & Partners in 2026: choose PrivateJetFinder for international / european trip + flat-fee transparency, or Jets &"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Best for First-time / occasional flyer, fast quote",
+      "url": "https://jetpickr.com/best-for/first-time-occasional-flyer-fast-quote/",
+      "description": "Top 2026 pick for First-time / occasional flyer, fast quote: Jettly, with Villiers Jets as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Repeat flyer",
+      "url": "https://jetpickr.com/best-for/repeat-flyer/",
+      "description": "Top 2026 pick for Repeat flyer (4+ trips/year): Villiers Jets, with Jettly as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for International / European trip + flat-fee transparency",
+      "url": "https://jetpickr.com/best-for/international-european-trip-plus-flat-fee/",
+      "description": "Top 2026 pick for International / European trip + flat-fee transparency: PrivateJetFinder, with Jettly as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Empty legs / corporate / aircraft purchase",
+      "url": "https://jetpickr.com/best-for/empty-legs-corporate-aircraft-purchase/",
+      "description": "Top 2026 pick for Empty legs / corporate / aircraft purchase: Jets & Partners, with Jettly as runner-up. Compare verified buyer fit."
+    }
+  ]
+}

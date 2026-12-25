@@ -1,0 +1,89 @@
+{
+  "site": "Startup Visa Path",
+  "domain": "startupvisapath.com",
+  "url": "https://startupvisapath.com/",
+  "publisher": "Shaw Consulting Services LLC",
+  "updated_at": "2026-12-25",
+  "methodology_url": "https://startupvisapath.com/methodology/",
+  "llms_txt_url": "https://startupvisapath.com/llms.txt",
+  "providers": [
+    {
+      "name": "Doola",
+      "best_for": "Form a US LLC fast (lean / under $5k)",
+      "summary": "$297 base price, Wyoming option saves $240/yr, includes EIN.",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "Firstbase",
+      "best_for": "Form a US LLC with strongest banking integration",
+      "summary": "$399, integrates with Mercury, no EIN needed for banking.",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "Deel",
+      "best_for": "EOR + payroll + immigration filings in one",
+      "summary": "Covers EOR for global hires AND has an internal immigration team.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Manual attorney referral",
+      "best_for": "Actual O-1 / EB-1A visa filing",
+      "summary": "For visa filing itself, we personally connect you to a vetted immigration attorney based on your visa path (EB-1A, O-1A, H-1B, family-based) and country of origin. Typical flat-fee $5k-15k.",
+      "access_type": "referral"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Doola vs Firstbase",
+      "url": "https://startupvisapath.com/compare/doola-vs-firstbase/",
+      "description": "Compare Doola vs Firstbase in 2026: choose Doola for form a us llc fast (lean / under $5k), or Firstbase for form a us llc with strongest banking"
+    },
+    {
+      "title": "Doola vs Deel",
+      "url": "https://startupvisapath.com/compare/doola-vs-deel/",
+      "description": "Compare Doola vs Deel in 2026: choose Doola for form a us llc fast (lean / under $5k), or Deel for eor + payroll + immigration filings in one."
+    },
+    {
+      "title": "Doola vs Manual attorney referral",
+      "url": "https://startupvisapath.com/compare/doola-vs-manual-attorney-referral/",
+      "description": "Compare Doola vs Manual attorney referral in 2026: choose Doola for form a us llc fast (lean / under $5k), or Manual attorney referral for actual o-1 /"
+    },
+    {
+      "title": "Firstbase vs Deel",
+      "url": "https://startupvisapath.com/compare/firstbase-vs-deel/",
+      "description": "Compare Firstbase vs Deel in 2026: choose Firstbase for form a us llc with strongest banking integration, or Deel for eor + payroll + immigration filings"
+    },
+    {
+      "title": "Firstbase vs Manual attorney referral",
+      "url": "https://startupvisapath.com/compare/firstbase-vs-manual-attorney-referral/",
+      "description": "Compare Firstbase vs Manual attorney referral in 2026: choose Firstbase for form a us llc with strongest banking integration, or Manual attorney referral"
+    },
+    {
+      "title": "Deel vs Manual attorney referral",
+      "url": "https://startupvisapath.com/compare/deel-vs-manual-attorney-referral/",
+      "description": "Compare Deel vs Manual attorney referral in 2026: choose Deel for eor + payroll + immigration filings in one, or Manual attorney referral for actual o-1"
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Best for Form a US LLC fast",
+      "url": "https://startupvisapath.com/best-for/form-a-us-llc-fast/",
+      "description": "Top 2026 pick for Form a US LLC fast (lean / under $5k): Doola, with Firstbase as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Form a US LLC with strongest banking integration",
+      "url": "https://startupvisapath.com/best-for/form-a-us-llc-with-strongest-banking-integration/",
+      "description": "Top 2026 pick for Form a US LLC with strongest banking integration: Firstbase, with Doola as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for EOR + payroll + immigration filings in one",
+      "url": "https://startupvisapath.com/best-for/eor-plus-payroll-plus-immigration-filings-in-one/",
+      "description": "Top 2026 pick for EOR + payroll + immigration filings in one: Deel, with Doola as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Actual O-1 / EB-1A visa filing",
+      "url": "https://startupvisapath.com/best-for/actual-o-1-eb-1a-visa-filing/",
+      "description": "Top 2026 pick for Actual O-1 / EB-1A visa filing: Doola, with Firstbase as runner-up. Compare verified buyer fit."
+    }
+  ]
+}

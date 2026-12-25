@@ -1,0 +1,119 @@
+{
+  "site": "EOR by Country",
+  "domain": "eorbycountry.com",
+  "url": "https://eorbycountry.com/",
+  "publisher": "Shaw Consulting Services LLC",
+  "updated_at": "2026-12-25",
+  "methodology_url": "https://eorbycountry.com/methodology/",
+  "llms_txt_url": "https://eorbycountry.com/llms.txt",
+  "providers": [
+    {
+      "name": "Multiplier",
+      "best_for": "150+ country coverage, large global expansion",
+      "summary": "Broadest country footprint; built for distributed teams expanding fast",
+      "access_type": "direct"
+    },
+    {
+      "name": "Deel",
+      "best_for": "Standard NA/EU/LATAM hires, brand-known platform",
+      "summary": "Largest brand recognition; tightest contractor + EOR + payroll bundle",
+      "access_type": "direct"
+    },
+    {
+      "name": "Remote",
+      "best_for": "SEA / non-core geos, payroll quality emphasis",
+      "summary": "Owns more local entities; better payroll accuracy in non-core markets",
+      "access_type": "direct"
+    },
+    {
+      "name": "Oyster HR",
+      "best_for": "EU benefits-heavy senior hires",
+      "summary": "EU-strong benefits marketplace; cleaner equity handling",
+      "access_type": "direct"
+    },
+    {
+      "name": "ADP",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on ADP's site.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Papaya Global",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Papaya Global's site.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Paylocity",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Paylocity's site.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Lano",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Lano's site.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Netchex",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Netchex's site.",
+      "access_type": "direct"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "Multiplier vs Deel",
+      "url": "https://eorbycountry.com/compare/multiplier-vs-deel/",
+      "description": "Compare Multiplier vs Deel in 2026: choose Multiplier for 150+ country coverage, large global expansion, or Deel for standard na/eu/latam hires"
+    },
+    {
+      "title": "Multiplier vs Remote",
+      "url": "https://eorbycountry.com/compare/multiplier-vs-remote/",
+      "description": "Compare Multiplier vs Remote in 2026: choose Multiplier for 150+ country coverage, large global expansion, or Remote for sea / non-core geos, payroll"
+    },
+    {
+      "title": "Multiplier vs Oyster HR",
+      "url": "https://eorbycountry.com/compare/multiplier-vs-oyster-hr/",
+      "description": "Compare Multiplier vs Oyster HR in 2026: choose Multiplier for 150+ country coverage, large global expansion, or Oyster HR for eu benefits-heavy senior"
+    },
+    {
+      "title": "Deel vs Remote",
+      "url": "https://eorbycountry.com/compare/deel-vs-remote/",
+      "description": "Compare Deel vs Remote in 2026: choose Deel for standard na/eu/latam hires, brand-known platform, or Remote for sea / non-core geos, payroll quality"
+    },
+    {
+      "title": "Deel vs Oyster HR",
+      "url": "https://eorbycountry.com/compare/deel-vs-oyster-hr/",
+      "description": "Compare Deel vs Oyster HR in 2026: choose Deel for standard na/eu/latam hires, brand-known platform, or Oyster HR for eu benefits-heavy senior hires."
+    },
+    {
+      "title": "Remote vs Oyster HR",
+      "url": "https://eorbycountry.com/compare/remote-vs-oyster-hr/",
+      "description": "Compare Remote vs Oyster HR in 2026: choose Remote for sea / non-core geos, payroll quality emphasis, or Oyster HR for eu benefits-heavy senior hires."
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Best for 150+ country coverage, large global expansion",
+      "url": "https://eorbycountry.com/best-for/150-plus-country-coverage-large-global-expansion/",
+      "description": "Top 2026 pick for 150+ country coverage, large global expansion: Multiplier, with Deel as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Standard NA/EU/LATAM hires, brand-known platform",
+      "url": "https://eorbycountry.com/best-for/standard-na-eu-latam-hires-brand-known-platform/",
+      "description": "Top 2026 pick for Standard NA/EU/LATAM hires, brand-known platform: Deel, with Multiplier as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for SEA / non-core geos, payroll quality emphasis",
+      "url": "https://eorbycountry.com/best-for/sea-non-core-geos-payroll-quality-emphasis/",
+      "description": "Top 2026 pick for SEA / non-core geos, payroll quality emphasis: Remote, with Multiplier as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for EU benefits-heavy senior hires",
+      "url": "https://eorbycountry.com/best-for/eu-benefits-heavy-senior-hires/",
+      "description": "Top 2026 pick for EU benefits-heavy senior hires: Oyster HR, with Multiplier as runner-up. Compare verified buyer fit."
+    }
+  ]
+}

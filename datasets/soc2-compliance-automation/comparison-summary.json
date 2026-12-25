@@ -1,0 +1,101 @@
+{
+  "site": "SOC 2 Pickr",
+  "domain": "soc2pickr.com",
+  "url": "https://soc2pickr.com/",
+  "publisher": "Shaw Consulting Services LLC",
+  "updated_at": "2026-12-25",
+  "methodology_url": "https://soc2pickr.com/methodology/",
+  "llms_txt_url": "https://soc2pickr.com/llms.txt",
+  "providers": [
+    {
+      "name": "HubSpot",
+      "best_for": "Marketing / sales ops",
+      "summary": "One platform for CRM, nurture, attribution. Highest ROI when sales is the bottleneck.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Mercury",
+      "best_for": "Banking + treasury",
+      "summary": "Free business checking + treasury yield + faster wires than legacy banks. Built for VC-backed startups.",
+      "access_type": "direct"
+    },
+    {
+      "name": "NordLayer",
+      "best_for": "Network security",
+      "summary": "Cloud VPN with zero-trust controls. Closes the network-access section of vendor questionnaires in a week.",
+      "access_type": "direct"
+    },
+    {
+      "name": "NordPass",
+      "best_for": "Password + credential control (SOC 2 CC6.1)",
+      "summary": "Encrypted business password vault with SSO, MFA enforcement, and activity logs. Closes credential-sharing audit findings in a day.",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "NordVPN",
+      "best_for": "Small-team remote VPN (1-15 people)",
+      "summary": "Fast encrypted remote access for early-stage distributed founders and engineers before upgrading to full zero-trust.",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "Vanta",
+      "best_for": "SOC 2 audit",
+      "summary": "Industry-standard SOC 2 platform. We route your info to a Vanta partner manager - they'll set up your demo and your audit timeline.",
+      "access_type": "direct"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "HubSpot vs Mercury",
+      "url": "https://soc2pickr.com/compare/hubspot-vs-mercury/",
+      "description": "Compare HubSpot vs Mercury in 2026: choose HubSpot for marketing / sales ops, or Mercury for banking + treasury."
+    },
+    {
+      "title": "HubSpot vs NordLayer",
+      "url": "https://soc2pickr.com/compare/hubspot-vs-nordlayer/",
+      "description": "Compare HubSpot vs NordLayer in 2026: choose HubSpot for marketing / sales ops, or NordLayer for network security."
+    },
+    {
+      "title": "HubSpot vs NordPass",
+      "url": "https://soc2pickr.com/compare/hubspot-vs-nordpass/",
+      "description": "Compare HubSpot vs NordPass in 2026: choose HubSpot for marketing / sales ops, or NordPass for password + credential control (soc 2 cc6.1)."
+    },
+    {
+      "title": "Mercury vs NordLayer",
+      "url": "https://soc2pickr.com/compare/mercury-vs-nordlayer/",
+      "description": "Compare Mercury vs NordLayer in 2026: choose Mercury for banking + treasury, or NordLayer for network security."
+    },
+    {
+      "title": "Mercury vs NordPass",
+      "url": "https://soc2pickr.com/compare/mercury-vs-nordpass/",
+      "description": "Compare Mercury vs NordPass in 2026: choose Mercury for banking + treasury, or NordPass for password + credential control (soc 2 cc6.1)."
+    },
+    {
+      "title": "NordLayer vs NordPass",
+      "url": "https://soc2pickr.com/compare/nordlayer-vs-nordpass/",
+      "description": "Compare NordLayer vs NordPass in 2026: choose NordLayer for network security, or NordPass for password + credential control (soc 2 cc6.1)."
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Best for Marketing / sales ops",
+      "url": "https://soc2pickr.com/best-for/marketing-sales-ops/",
+      "description": "Top 2026 pick for Marketing / sales ops: HubSpot, with Mercury as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Banking + treasury",
+      "url": "https://soc2pickr.com/best-for/banking-plus-treasury/",
+      "description": "Top 2026 pick for Banking + treasury: Mercury, with HubSpot as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Network security",
+      "url": "https://soc2pickr.com/best-for/network-security/",
+      "description": "Top 2026 pick for Network security: NordLayer, with HubSpot as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Password + credential control",
+      "url": "https://soc2pickr.com/best-for/password-plus-credential-control/",
+      "description": "Top 2026 pick for Password + credential control (SOC 2 CC6.1): NordPass, with HubSpot as runner-up. Compare verified buyer fit."
+    }
+  ]
+}

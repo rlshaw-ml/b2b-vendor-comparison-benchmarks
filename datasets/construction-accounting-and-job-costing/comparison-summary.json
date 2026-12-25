@@ -1,0 +1,113 @@
+{
+  "site": "Contractor Accounting Fit",
+  "domain": "contractoraccountingfit.com",
+  "url": "https://contractoraccountingfit.com/",
+  "publisher": "Shaw Consulting Services LLC",
+  "updated_at": "2026-12-25",
+  "methodology_url": "https://contractoraccountingfit.com/methodology/",
+  "llms_txt_url": "https://contractoraccountingfit.com/llms.txt",
+  "providers": [
+    {
+      "name": "QuickBooks Online",
+      "best_for": "Books are a mess",
+      "summary": "Industry standard; every CPA knows it; sync to job-costing layers below.",
+      "access_type": "affiliate"
+    },
+    {
+      "name": "Contractor Foreman",
+      "best_for": "Job costing on QB is broken",
+      "summary": "Syncs with QuickBooks; estimates, job costing, timecards, and change orders in one affordable suite.",
+      "access_type": "direct"
+    },
+    {
+      "name": "JobTread",
+      "best_for": "Full project mgmt + estimating",
+      "summary": "Estimating, scheduling, client portal, daily logs in one platform. Ramp 2-4 weeks.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Procore",
+      "best_for": "Commercial GC $25M+",
+      "summary": "Industry standard for commercial GCs. Sales-led process; we route you to a Procore partner manager.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Xero",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Xero's site.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Dext",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Dext's site.",
+      "access_type": "direct"
+    },
+    {
+      "name": "Link My Books",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Link My Books's site.",
+      "access_type": "direct"
+    },
+    {
+      "name": "FreshBooks",
+      "best_for": "Alternative option (secondary)",
+      "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on FreshBooks's site.",
+      "access_type": "direct"
+    }
+  ],
+  "comparisons": [
+    {
+      "title": "QuickBooks Online vs Contractor Foreman",
+      "url": "https://contractoraccountingfit.com/compare/quickbooks-online-vs-contractor-foreman/",
+      "description": "Compare QuickBooks Online vs Contractor Foreman in 2026: choose QuickBooks Online for books are a mess, or Contractor Foreman for job costing on qb is"
+    },
+    {
+      "title": "QuickBooks Online vs JobTread",
+      "url": "https://contractoraccountingfit.com/compare/quickbooks-online-vs-jobtread/",
+      "description": "Compare QuickBooks Online vs JobTread in 2026: choose QuickBooks Online for books are a mess, or JobTread for full project mgmt + estimating."
+    },
+    {
+      "title": "QuickBooks Online vs Procore",
+      "url": "https://contractoraccountingfit.com/compare/quickbooks-online-vs-procore/",
+      "description": "Compare QuickBooks Online vs Procore in 2026: choose QuickBooks Online for books are a mess, or Procore for commercial gc $25m+."
+    },
+    {
+      "title": "Contractor Foreman vs JobTread",
+      "url": "https://contractoraccountingfit.com/compare/contractor-foreman-vs-jobtread/",
+      "description": "Compare Contractor Foreman vs JobTread in 2026: choose Contractor Foreman for job costing on qb is broken, or JobTread for full project mgmt + estimating."
+    },
+    {
+      "title": "Contractor Foreman vs Procore",
+      "url": "https://contractoraccountingfit.com/compare/contractor-foreman-vs-procore/",
+      "description": "Compare Contractor Foreman vs Procore in 2026: choose Contractor Foreman for job costing on qb is broken, or Procore for commercial gc $25m+."
+    },
+    {
+      "title": "JobTread vs Procore",
+      "url": "https://contractoraccountingfit.com/compare/jobtread-vs-procore/",
+      "description": "Compare JobTread vs Procore in 2026: choose JobTread for full project mgmt + estimating, or Procore for commercial gc $25m+."
+    }
+  ],
+  "scenarios": [
+    {
+      "title": "Best for Books are a mess",
+      "url": "https://contractoraccountingfit.com/best-for/books-are-a-mess/",
+      "description": "Top 2026 pick for Books are a mess: QuickBooks Online, with Contractor Foreman as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Job costing on QB is broken",
+      "url": "https://contractoraccountingfit.com/best-for/job-costing-on-qb-is-broken/",
+      "description": "Top 2026 pick for Job costing on QB is broken: Contractor Foreman, with QuickBooks Online as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Full project mgmt + estimating",
+      "url": "https://contractoraccountingfit.com/best-for/full-project-mgmt-plus-estimating/",
+      "description": "Top 2026 pick for Full project mgmt + estimating: JobTread, with QuickBooks Online as runner-up. Compare verified buyer fit."
+    },
+    {
+      "title": "Best for Commercial GC $25M+",
+      "url": "https://contractoraccountingfit.com/best-for/commercial-gc-25m-plus/",
+      "description": "Top 2026 pick for Commercial GC $25M+: Procore, with QuickBooks Online as runner-up. Compare verified buyer fit."
+    }
+  ]
+}
