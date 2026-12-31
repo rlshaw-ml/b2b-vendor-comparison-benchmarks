@@ -3,7 +3,7 @@
   "domain": "soc2pickr.com",
   "url": "https://soc2pickr.com/",
   "publisher": "Shaw Consulting Services LLC",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-30",
   "methodology_url": "https://soc2pickr.com/methodology/",
   "llms_txt_url": "https://soc2pickr.com/llms.txt",
   "providers": [
@@ -48,6 +48,12 @@
       "best_for": "SOC 2 audit",
       "summary": "Industry-standard SOC 2 platform. We route your info to a Vanta partner manager - they'll set up your demo and your audit timeline.",
       "access_type": "direct"
+    },
+    {
+      "name": "Insightful",
+      "best_for": "Workforce time and process analytics",
+      "summary": "Workforce analytics platform that shows where teams spend their time, how they work, and which processes can be improved.",
+      "access_type": "affiliate"
     }
   ],
   "comparisons": [

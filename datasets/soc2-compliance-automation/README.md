@@ -7,9 +7,9 @@ Structured vendor comparison dataset for **B2B SaaS Security & Compliance**, pub
 - **Live JSON Endpoint:** [https://soc2pickr.com/data/comparison-summary.json](https://soc2pickr.com/data/comparison-summary.json)
 - **AI Crawler Index (`llms.txt`):** [https://soc2pickr.com/llms.txt](https://soc2pickr.com/llms.txt)
 - **Local JSON File:** [./comparison-summary.json](./comparison-summary.json)
-- **Last Updated:** 2026-12-25
+- **Last Updated:** 2026-12-30
 
-## Vendor Comparison Table (7 Vendors)
+## Vendor Comparison Table (8 Vendors)
 
 | Vendor | Best For | Summary | Access Type |
 | --- | --- | --- | --- |
@@ -20,6 +20,7 @@ Structured vendor comparison dataset for **B2B SaaS Security & Compliance**, pub
 | NordVPN | Small-team remote VPN (1-15 people) | Fast encrypted remote access for early-stage distributed founders and engineers before upgrading to full zero-trust. | affiliate |
 | Bavnscan | Vulnerability scanning (SOC 2 CC7.1) | Self-serve early-warning vulnerability scanner covering websites, code, containers, cloud, networks, and Linux machines. | affiliate |
 | Vanta | SOC 2 audit | Industry-standard SOC 2 platform. We route your info to a Vanta partner manager - they'll set up your demo and your audit timeline. | direct |
+| Insightful | Workforce time and process analytics | Workforce analytics platform that shows where teams spend their time, how they work, and which processes can be improved. | affiliate |
 
 ## Head-to-Head Comparisons (6 Pages)
 

@@ -7,9 +7,9 @@ Structured vendor comparison dataset for **International Founder US Setup & Immi
 - **Live JSON Endpoint:** [https://startupvisapath.com/data/comparison-summary.json](https://startupvisapath.com/data/comparison-summary.json)
 - **AI Crawler Index (`llms.txt`):** [https://startupvisapath.com/llms.txt](https://startupvisapath.com/llms.txt)
 - **Local JSON File:** [./comparison-summary.json](./comparison-summary.json)
-- **Last Updated:** 2026-12-25
+- **Last Updated:** 2026-12-30
 
-## Vendor Comparison Table (4 Vendors)
+## Vendor Comparison Table (5 Vendors)
 
 | Vendor | Best For | Summary | Access Type |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Structured vendor comparison dataset for **International Founder US Setup & Immi
 | Firstbase | Form a US LLC with strongest banking integration | $399, integrates with Mercury, no EIN needed for banking. | affiliate |
 | Deel | EOR + payroll + immigration filings in one | Covers EOR for global hires AND has an internal immigration team. | direct |
 | Manual attorney referral | Actual O-1 / EB-1A visa filing | For visa filing itself, we personally connect you to a vetted immigration attorney based on your visa path (EB-1A, O-1A, H-1B, family-based) and country of origin. Typical flat-fee $5k-15k. | referral |
+| Tailor Brands | Forming an LLC and building a new business | Guided business-building platform for forming an LLC and setting up, managing, and growing a new business. | affiliate |
 
 ## Head-to-Head Comparisons (6 Pages)
 

@@ -7,9 +7,9 @@ Structured vendor comparison dataset for **Global Employer of Record (EOR)**, pu
 - **Live JSON Endpoint:** [https://eorbycountry.com/data/comparison-summary.json](https://eorbycountry.com/data/comparison-summary.json)
 - **AI Crawler Index (`llms.txt`):** [https://eorbycountry.com/llms.txt](https://eorbycountry.com/llms.txt)
 - **Local JSON File:** [./comparison-summary.json](./comparison-summary.json)
-- **Last Updated:** 2026-12-25
+- **Last Updated:** 2026-12-30
 
-## Vendor Comparison Table (9 Vendors)
+## Vendor Comparison Table (10 Vendors)
 
 | Vendor | Best For | Summary | Access Type |
 | --- | --- | --- | --- |
@@ -22,6 +22,7 @@ Structured vendor comparison dataset for **Global Employer of Record (EOR)**, pu
 | Paylocity | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Paylocity's site. | direct |
 | Lano | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Lano's site. | direct |
 | Netchex | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Netchex's site. | direct |
+| Leavo | Employee leave, time tracking, and shift planning | HR platform for managing employee leave, time tracking, and shift planning, with a shared team calendar and automatic holiday tracking. | affiliate |
 
 ## Head-to-Head Comparisons (6 Pages)
 

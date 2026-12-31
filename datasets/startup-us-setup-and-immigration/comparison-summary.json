@@ -3,7 +3,7 @@
   "domain": "startupvisapath.com",
   "url": "https://startupvisapath.com/",
   "publisher": "Shaw Consulting Services LLC",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-30",
   "methodology_url": "https://startupvisapath.com/methodology/",
   "llms_txt_url": "https://startupvisapath.com/llms.txt",
   "providers": [
@@ -30,6 +30,12 @@
       "best_for": "Actual O-1 / EB-1A visa filing",
       "summary": "For visa filing itself, we personally connect you to a vetted immigration attorney based on your visa path (EB-1A, O-1A, H-1B, family-based) and country of origin. Typical flat-fee $5k-15k.",
       "access_type": "referral"
+    },
+    {
+      "name": "Tailor Brands",
+      "best_for": "Forming an LLC and building a new business",
+      "summary": "Guided business-building platform for forming an LLC and setting up, managing, and growing a new business.",
+      "access_type": "affiliate"
     }
   ],
   "comparisons": [

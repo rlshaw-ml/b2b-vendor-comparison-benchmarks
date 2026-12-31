@@ -3,7 +3,7 @@
   "domain": "eorbycountry.com",
   "url": "https://eorbycountry.com/",
   "publisher": "Shaw Consulting Services LLC",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-30",
   "methodology_url": "https://eorbycountry.com/methodology/",
   "llms_txt_url": "https://eorbycountry.com/llms.txt",
   "providers": [
@@ -60,6 +60,12 @@
       "best_for": "Alternative option (secondary)",
       "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Netchex's site.",
       "access_type": "direct"
+    },
+    {
+      "name": "Leavo",
+      "best_for": "Employee leave, time tracking, and shift planning",
+      "summary": "HR platform for managing employee leave, time tracking, and shift planning, with a shared team calendar and automatic holiday tracking.",
+      "access_type": "affiliate"
     }
   ],
   "comparisons": [

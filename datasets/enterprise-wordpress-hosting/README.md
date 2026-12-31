@@ -9,7 +9,7 @@ Structured vendor comparison dataset for **Enterprise WordPress Hosting**, publi
 - **Local JSON File:** [./comparison-summary.json](./comparison-summary.json)
 - **Last Updated:** 2026-12-30
 
-## Vendor Comparison Table (8 Vendors)
+## Vendor Comparison Table (9 Vendors)
 
 | Vendor | Best For | Summary | Access Type |
 | --- | --- | --- | --- |
@@ -20,7 +20,8 @@ Structured vendor comparison dataset for **Enterprise WordPress Hosting**, publi
 | UptimeRobot | 24/7 uptime, SSL, and keyword monitoring | Website, SSL, keyword, and cron monitoring with email, SMS, and Slack alerts to catch WordPress outages early. | affiliate |
 | Liquid Web | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Liquid Web's site. | direct |
 | Bluehost | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Bluehost's site. | direct |
-| Elementor | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Elementor's site. | direct |
+| Elementor | Alternative option (secondary) | Tracked alternative provider in this category. Verify current pricing and feature fit directly on Elementor's site. | affiliate |
+| WP Rocket | WordPress caching and performance | Caching plugin for WordPress that improves site speed with page caching, cache preloading, and lazy loading. | affiliate |
 
 ## Head-to-Head Comparisons (6 Pages)
 

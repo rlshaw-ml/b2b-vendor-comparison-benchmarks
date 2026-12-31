@@ -53,7 +53,13 @@
       "name": "Elementor",
       "best_for": "Alternative option (secondary)",
       "summary": "Tracked alternative provider in this category. Verify current pricing and feature fit directly on Elementor's site.",
-      "access_type": "direct"
+      "access_type": "affiliate"
+    },
+    {
+      "name": "WP Rocket",
+      "best_for": "WordPress caching and performance",
+      "summary": "Caching plugin for WordPress that improves site speed with page caching, cache preloading, and lazy loading.",
+      "access_type": "affiliate"
     }
   ],
   "comparisons": [
