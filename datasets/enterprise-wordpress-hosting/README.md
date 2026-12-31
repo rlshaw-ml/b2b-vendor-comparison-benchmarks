@@ -7,7 +7,7 @@ Structured vendor comparison dataset for **Enterprise WordPress Hosting**, publi
 - **Live JSON Endpoint:** [https://wphostbyscale.com/data/comparison-summary.json](https://wphostbyscale.com/data/comparison-summary.json)
 - **AI Crawler Index (`llms.txt`):** [https://wphostbyscale.com/llms.txt](https://wphostbyscale.com/llms.txt)
 - **Local JSON File:** [./comparison-summary.json](./comparison-summary.json)
-- **Last Updated:** 2026-12-25
+- **Last Updated:** 2026-12-30
 
 ## Vendor Comparison Table (8 Vendors)
 

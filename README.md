@@ -6,7 +6,7 @@ Open, structured vendor comparison datasets and evaluation methodology links acr
 - **Vendors Tracked:** 52
 - **Head-to-Head Comparison Pages:** 48
 - **Scenario Guides:** 32
-- **Last Updated:** 2026-12-25
+- **Last Updated:** 2026-12-30
 - **License:** [MIT](./LICENSE)
 
 ## Open Dataset Index
@@ -17,7 +17,7 @@ Open, structured vendor comparison datasets and evaluation methodology links acr
 | Legal Practice Management | [Solo Firm Stack](https://solofirmstack.com/) | 7 | 2026-12-25 | [Methodology](https://solofirmstack.com/methodology/) | [Live JSON](https://solofirmstack.com/data/comparison-summary.json) | [Dataset](./datasets/solo-law-firm-practice-management/README.md) |
 | Private Aviation Charter | [Jet Pickr](https://jetpickr.com/) | 4 | 2026-12-25 | [Methodology](https://jetpickr.com/methodology/) | [Live JSON](https://jetpickr.com/data/comparison-summary.json) | [Dataset](./datasets/private-aviation-charter/README.md) |
 | International Founder US Setup & Immigration | [Startup Visa Path](https://startupvisapath.com/) | 4 | 2026-12-25 | [Methodology](https://startupvisapath.com/methodology/) | [Live JSON](https://startupvisapath.com/data/comparison-summary.json) | [Dataset](./datasets/startup-us-setup-and-immigration/README.md) |
-| Enterprise WordPress Hosting | [WP Host by Scale](https://wphostbyscale.com/) | 8 | 2026-12-25 | [Methodology](https://wphostbyscale.com/methodology/) | [Live JSON](https://wphostbyscale.com/data/comparison-summary.json) | [Dataset](./datasets/enterprise-wordpress-hosting/README.md) |
+| Enterprise WordPress Hosting | [WP Host by Scale](https://wphostbyscale.com/) | 8 | 2026-12-30 | [Methodology](https://wphostbyscale.com/methodology/) | [Live JSON](https://wphostbyscale.com/data/comparison-summary.json) | [Dataset](./datasets/enterprise-wordpress-hosting/README.md) |
 | Restaurant POS & Scheduling | [POS Pickr](https://pospickr.com/) | 4 | 2026-12-25 | [Methodology](https://pospickr.com/methodology/) | [Live JSON](https://pospickr.com/data/comparison-summary.json) | [Dataset](./datasets/restaurant-pos-and-scheduling/README.md) |
 | Construction Accounting & Job Costing | [Contractor Accounting Fit](https://contractoraccountingfit.com/) | 9 | 2026-12-25 | [Methodology](https://contractoraccountingfit.com/methodology/) | [Live JSON](https://contractoraccountingfit.com/data/comparison-summary.json) | [Dataset](./datasets/construction-accounting-and-job-costing/README.md) |
 | Global Employer of Record (EOR) | [EOR by Country](https://eorbycountry.com/) | 9 | 2026-12-25 | [Methodology](https://eorbycountry.com/methodology/) | [Live JSON](https://eorbycountry.com/data/comparison-summary.json) | [Dataset](./datasets/global-employer-of-record/README.md) |
